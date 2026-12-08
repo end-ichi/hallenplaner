@@ -1,6 +1,8 @@
 # Hallenplaner
 
-## Linux
+## Installation
+
+### Linux
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/), extract the archive, and open a terminal in the project directory:
 
@@ -11,9 +13,13 @@ uv run main
 
 The browser opens automatically. Ctrl+C stops the server.
 
-## Windows / macOS
+### Windows / macOS
 
-Consider switching to Linux — it's superior in every way now.
+Consider switching to Linux — it's simply the better choice now.
+
+<sub>
+But yeah, the installation is exactly the same pretty much. 
+</sub>
 
 ## Usage
 
