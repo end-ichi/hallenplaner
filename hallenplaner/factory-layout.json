@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "width": 28,
+  "height": 11.25,
+  "lines": true,
+  "labels": true,
+  "items": [
+    {
+      "id": "starter-door",
+      "type": "door",
+      "x": 0.06,
+      "y": 1.2,
+      "w": 1.8,
+      "h": 0.12,
+      "angle": 90
+    },
+    {
+      "id": "box-0-0",
+      "type": "kasten",
+      "x": 5.6,
+      "y": 1.9,
+      "w": 1.5,
+      "h": 0.5,
+      "angle": 90
+    },
+    {
+      "id": "boxmat-0-0",
+      "type": "duenn",
+      "x": 6.35,
+      "y": 1.9,
+      "w": 2.0,
+      "h": 1.0,
+      "angle": 90
+    },
+    {
+      "id": "box-0-1",
+      "type": "kasten",
+      "x": 10.1,
+      "y": 1.9,
+      "w": 1.5,
+      "h": 0.5,
+      "angle": 90
+    },
+    {
+      "id": "boxmat-0-1",
+      "type": "duenn",
+      "x": 10.85,
+      "y": 1.9,
+      "w": 2.0,
+      "h": 1.0,
+      "angle": 90
+    },
+    {
+      "id": "box-1-0",
+      "type": "kasten",
+      "x": 5.6,
+      "y": 5.35,
+      "w": 1.5,
+      "h": 0.5,
+      "angle": 90
+    },
+    {
+      "id": "boxmat-1-0",
+      "type": "duenn",
+      "x": 6.35,
+      "y": 5.35,
+      "w": 2.0,
+      "h": 1.0,
+      "angle": 90
+    },
+    {
+      "id": "box-1-1",
+      "type": "kasten",
+      "x": 10.1,
+      "y": 5.35,
+      "w": 1.5,
+      "h": 0.5,
+      "angle": 90
+    },
+    {
+      "id": "boxmat-1-1",
+      "type": "duenn",
+      "x": 10.85,
+      "y": 5.35,
+      "w": 2.0,
+      "h": 1.0,
+      "angle": 90
+    },
+    {
+      "id": "starter-beam",
+      "type": "balken",
+      "x": 14.0,
+      "y": 3.85,
+      "w": 5.0,
+      "h": 0.15,
+      "angle": 90,
+      "labelPos": "left",
+      "labelAngle": 90
+    },
+    {
+      "id": "starter-lowbeam",
+      "type": "niedrig",
+      "x": 14.95,
+      "y": 3.85,
+      "w": 5.0,
+      "h": 0.15,
+      "angle": 90,
+      "labelPos": "right",
+      "labelAngle": 90
+    },
+    {
+      "id": "reck-mat-1",
+      "type": "weich",
+      "x": 20.5,
+      "y": 2.3,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "reck-mat-2",
+      "type": "weich",
+      "x": 23.5,
+      "y": 2.3,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "reck-mat-3",
+      "type": "hart",
+      "x": 20.5,
+      "y": 4.7,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "reck-mat-4",
+      "type": "hart",
+      "x": 23.5,
+      "y": 4.7,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "starter-reck-upper",
+      "type": "reck",
+      "x": 22.0,
+      "y": 2.3,
+      "w": 2.4,
+      "h": 0.12,
+      "angle": 90,
+      "labelPos": "top",
+      "labelAngle": 0,
+      "label": "Reck - ganz oben"
+    },
+    {
+      "id": "starter-reck-lower",
+      "type": "reck",
+      "x": 22.0,
+      "y": 4.7,
+      "w": 2.4,
+      "h": 0.12,
+      "angle": 90,
+      "labelPos": "bottom",
+      "labelAngle": 0,
+      "label": "Reck - niedrig"
+    },
+    {
+      "id": "starter-air",
+      "type": "airtrack",
+      "x": 13.0,
+      "y": 10.25,
+      "w": 12.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "air-mat-left",
+      "type": "weich",
+      "x": 5.5,
+      "y": 10.25,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "air-mat-right-bottom",
+      "type": "weich",
+      "x": 20.5,
+      "y": 10.25,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "air-mat-right-top",
+      "type": "weich",
+      "x": 20.5,
+      "y": 8.25,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "air-mat-far-right",
+      "type": "weich",
+      "x": 23.5,
+      "y": 10.25,
+      "w": 3.0,
+      "h": 2.0,
+      "angle": 0
+    },
+    {
+      "id": "starter-table",
+      "type": "tisch",
+      "x": 18.4,
+      "y": 7.575,
+      "w": 1.2,
+      "h": 0.95,
+      "angle": 0
+    },
+    {
+      "id": "starter-foam-under-table",
+      "type": "foam",
+      "x": 18.2,
+      "y": 8.65,
+      "w": 1.6,
+      "h": 1.2,
+      "angle": 0,
+      "face": "F",
+      "labelAngle": 0
+    },
+    {
+      "id": "starter-foam-corner",
+      "type": "foam",
+      "x": 22.5,
+      "y": 8.45,
+      "w": 1,
+      "h": 1.6,
+      "angle": 0,
+      "face": "H",
+      "labelAngle": 0
+    }
+  ]
+}

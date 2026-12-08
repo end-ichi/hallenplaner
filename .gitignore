@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+default-layout.json
+*.tmp
+.work/

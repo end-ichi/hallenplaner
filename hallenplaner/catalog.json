@@ -1,0 +1,196 @@
+[
+  {
+    "id": "airtrack",
+    "name": "Airtrack",
+    "w": 12,
+    "h": 2,
+    "color": "#3282c6",
+    "style": "air"
+  },
+  {
+    "id": "weich",
+    "name": "Weichbodenmatte",
+    "w": 3,
+    "h": 2,
+    "color": "#22558c",
+    "style": "soft",
+    "labelLines": [
+      "Weichboden-",
+      "matte"
+    ]
+  },
+  {
+    "id": "hart",
+    "name": "Hartbodenmatte",
+    "w": 3,
+    "h": 2,
+    "color": "#e8c749",
+    "style": "mat",
+    "labelLines": [
+      "Hartboden-",
+      "matte"
+    ]
+  },
+  {
+    "id": "duenn",
+    "name": "Dünne Matte",
+    "w": 2,
+    "h": 1,
+    "color": "#599bd7",
+    "style": "mat",
+    "labelLines": [
+      "Dünne",
+      "Matte"
+    ]
+  },
+  {
+    "id": "judo",
+    "name": "Judo-Matte",
+    "w": 1,
+    "h": 1,
+    "color": "#326caa",
+    "style": "judo",
+    "labelLines": [
+      "Judo-",
+      "Matte"
+    ]
+  },
+  {
+    "id": "reck",
+    "name": "Reck",
+    "w": 2.4,
+    "h": 0.12,
+    "color": "#bfc4c9",
+    "style": "bar"
+  },
+  {
+    "id": "balken",
+    "name": "Schwebebalken",
+    "w": 5,
+    "h": 0.15,
+    "color": "#b49371",
+    "style": "beam"
+  },
+  {
+    "id": "niedrig",
+    "name": "Niedriger Balken",
+    "w": 5,
+    "h": 0.15,
+    "color": "#cfb397",
+    "style": "lowbeam"
+  },
+  {
+    "id": "kasten",
+    "name": "Kasten",
+    "w": 1.5,
+    "h": 0.5,
+    "color": "#9b633b",
+    "style": "box"
+  },
+  {
+    "id": "hocker",
+    "name": "Hocker",
+    "w": 0.5,
+    "h": 0.5,
+    "color": "#ad7749",
+    "style": "box"
+  },
+  {
+    "id": "pferd",
+    "name": "Pferd",
+    "w": 1.6,
+    "h": 0.65,
+    "color": "#d5bb94",
+    "style": "horse"
+  },
+  {
+    "id": "bock",
+    "name": "Bock",
+    "w": 1.1,
+    "h": 0.55,
+    "color": "#d9bf97",
+    "style": "buck"
+  },
+  {
+    "id": "brett",
+    "name": "Sprungbrett",
+    "w": 1.2,
+    "h": 0.6,
+    "color": "#b89065",
+    "style": "spring",
+    "labelLines": [
+      "Sprung-",
+      "brett"
+    ]
+  },
+  {
+    "id": "kleinkasten",
+    "name": "Niedriger Kasten",
+    "w": 0.7,
+    "h": 0.5,
+    "color": "#9b633b",
+    "style": "box",
+    "hidden": true
+  },
+  {
+    "id": "tisch",
+    "name": "Sprungtisch",
+    "w": 1.2,
+    "h": 0.95,
+    "color": "#d5bb94",
+    "style": "horse",
+    "labelLines": [
+      "Sprung-",
+      "tisch"
+    ]
+  },
+  {
+    "id": "bank",
+    "name": "Bank",
+    "w": 4,
+    "h": 0.28,
+    "color": "#b49371",
+    "style": "bench"
+  },
+  {
+    "id": "barren",
+    "name": "Barren",
+    "w": 3,
+    "h": 1.375,
+    "color": "#4f7356",
+    "style": "parallel"
+  },
+  {
+    "id": "door",
+    "name": "Tür",
+    "w": 1.8,
+    "h": 0.12,
+    "color": "#8e9891",
+    "style": "door"
+  },
+  {
+    "id": "foam",
+    "name": "Foam-Block",
+    "w": 1.6,
+    "h": 1.2,
+    "color": "#22558c",
+    "style": "foam",
+    "sides": [
+      1,
+      1.2,
+      1.6
+    ],
+    "labelLines": [
+      "Foam-",
+      "Block"
+    ]
+  },
+  {
+    "id": "text",
+    "name": "Text",
+    "w": 3,
+    "h": 0.5,
+    "color": "#172c23",
+    "style": "text"
+  }
+]
